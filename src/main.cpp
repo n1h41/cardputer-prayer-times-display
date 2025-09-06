@@ -21,31 +21,7 @@ const int dayLightOffset_sec = 0;
 unsigned long lastUpdate = 0;
 const signed long updateInterval = 1000;
 
-struct SalahTimes {
-  String Fajr;
-  String Dhuhr;
-  String Asr;
-  String Maghrib;
-  String Isha;
-};
-
-String convertTo12HourFormat(const String &time24) {
-  int hour = time24.substring(0, 2).toInt();
-  int minute = time24.substring(3, 5).toInt();
-  String period = "AM";
-
-  if (hour >= 12) {
-    period = "PM";
-    if (hour > 12)
-      hour -= 12;
-  } else if (hour == 0) {
-    hour = 12;
-  }
-
-  char buffer[6];
-  snprintf(buffer, sizeof(buffer), "%02d:%02d", hour, minute);
-  return String(buffer) + " " + period;
-}
+#include "utils.h"
 
 bool fetchSalahTimes(String date, String city, String country,
                      SalahTimes &times) {
