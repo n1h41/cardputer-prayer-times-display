@@ -1,0 +1,48 @@
+# PlatformIO build and dependency directories
+.pio/
+.pioenvs/
+.piolibdeps/
+.libdeps/
+__pycache__/
+*.pyc
+
+# Compiled object files, binaries, and firmware
+*.elf
+*.bin
+*.hex
+*.map
+*.exe
+*.out
+
+# Arduino/ESP32 build artifacts
+*.d
+*.dep
+*.a
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# C/C++ compilation database
+compile_commands.json
+
+# PlatformIO test output
+.test/
+
+# Logs
+*.log
+
+# Misc
+*.orig
+*.rej
+
+# Ignore environment files (if used for secrets)
+.env
