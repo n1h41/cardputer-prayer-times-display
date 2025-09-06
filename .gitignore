@@ -46,3 +46,6 @@ compile_commands.json
 
 # Ignore environment files (if used for secrets)
 .env
+
+# ..
+.cache/
